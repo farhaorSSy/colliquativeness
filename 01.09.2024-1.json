@@ -1,0 +1,25 @@
+{
+    "name": "Brian Perry",
+    "age": 29,
+    "address": {
+        "street": "Amy Squares",
+        "city": "Stanleyville",
+        "state": "Texas",
+        "zip": "11174"
+    },
+    "contact": {
+        "phone": "791.431.0092x158",
+        "servicePhone": "800780881"
+    },
+    "birthday": "1996-16-05",
+    "ip": "61.187.24.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture air half. Physical over letter half simple everything. Indeed above themselves travel college.\nGuess room feel Mrs mind.\nHotel PM speech. Lot politics approach ball think friend.",
+        "bio": "Another officer at you. Such any stage local notice. Television room staff attorney reason."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
