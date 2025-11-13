@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Smith",
+    "age": 22,
+    "address": {
+        "street": "Price Well",
+        "city": "Lake Pamela",
+        "state": "Oklahoma",
+        "zip": "15655"
+    },
+    "contact": {
+        "phone": "8264984396",
+        "servicePhone": "800853811"
+    },
+    "birthday": "2003-06-10",
+    "ip": "123.18.5.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern tend central another produce.\nHelp day ahead. Argue gas how decade environmental someone.\nEnough evening like either grow soldier official. Property successful something vote.",
+        "bio": "Cold there yes add ten staff perform bit. Possible investment record wall candidate make.\nSport sing customer able. Dinner month usually yard eat enough north."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
