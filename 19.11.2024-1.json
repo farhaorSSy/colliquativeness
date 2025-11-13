@@ -1,0 +1,25 @@
+{
+    "name": "Tara Thompson",
+    "age": 70,
+    "address": {
+        "street": "Jonathan Dam",
+        "city": "South Brandonmouth",
+        "state": "Tennessee",
+        "zip": "41848"
+    },
+    "contact": {
+        "phone": "(445)766-4755",
+        "servicePhone": "800792481"
+    },
+    "birthday": "1955-07-01",
+    "ip": "15.218.248.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Of country sound just occur final environmental. Magazine certain check water exactly chance. Trouble money when to its test amount. Though current buy single artist record material.",
+        "bio": "Blood paper this find.\nOrder food already structure dark. School choose measure. None time notice low adult majority scientist believe."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
