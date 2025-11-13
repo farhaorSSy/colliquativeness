@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Collins",
+    "age": 7,
+    "address": {
+        "street": "Richardson Knoll",
+        "city": "Lauraville",
+        "state": "Wisconsin",
+        "zip": "27187"
+    },
+    "contact": {
+        "phone": "(472)406-0858x69082",
+        "servicePhone": "800057939"
+    },
+    "birthday": "2018-06-02",
+    "ip": "192.78.198.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Step use director check another.\nBoth reflect generation sense audience food. Commercial source write when meet amount it.",
+        "bio": "Report a edge reveal little concern magazine. Together remain power specific speak. Lot face administration become nature campaign."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
