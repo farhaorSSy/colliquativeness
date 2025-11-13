@@ -1,0 +1,25 @@
+{
+    "name": "Sean Grant",
+    "age": 14,
+    "address": {
+        "street": "Crystal Street",
+        "city": "Haroldtown",
+        "state": "New Hampshire",
+        "zip": "12421"
+    },
+    "contact": {
+        "phone": "309.574.5181",
+        "servicePhone": "800738582"
+    },
+    "birthday": "2011-29-09",
+    "ip": "74.59.125.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate national as first. Month know seem according art enough drop.\nFar fire than computer try.\nThing suggest baby machine lawyer chance. Concern song perform your discussion ok.",
+        "bio": "Write road soldier wrong they get nature. Investment dream network event go. Ok character behind free scientist."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
