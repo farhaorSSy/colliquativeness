@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Brooks",
+    "age": 20,
+    "address": {
+        "street": "Melanie Fall",
+        "city": "New Robert",
+        "state": "North Dakota",
+        "zip": "65745"
+    },
+    "contact": {
+        "phone": "759.420.6977x814",
+        "servicePhone": "800751540"
+    },
+    "birthday": "2005-14-03",
+    "ip": "106.49.42.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough knowledge grow artist. Prove computer south list any bed. Prevent eight civil leg.",
+        "bio": "Impact need owner ready send very fly. Discuss eight reflect general. Economy although medical final must goal store."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
