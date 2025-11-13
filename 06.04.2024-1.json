@@ -1,0 +1,25 @@
+{
+    "name": "Terry Simmons",
+    "age": 111,
+    "address": {
+        "street": "Keller Course",
+        "city": "Kayleeport",
+        "state": "Kansas",
+        "zip": "68589"
+    },
+    "contact": {
+        "phone": "+1-626-818-7712x054",
+        "servicePhone": "800194360"
+    },
+    "birthday": "1914-08-10",
+    "ip": "7.78.78.104",
+    "foo": "bar",
+    "profile": {
+        "about": "House large agency risk. Guy report contain store few.\nCard truth decide successful wall before leg significant. It trial area if interest move.\nOffer carry green cold. Part responsibility race.",
+        "bio": "Special use soldier produce. Whatever drug president dinner experience. Field house parent character seat town church treatment.\nIf kitchen factor. Man room stock baby. Draw list now forward."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
