@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Perkins DVM",
+    "age": 23,
+    "address": {
+        "street": "Gallegos Pass",
+        "city": "West Andrewfurt",
+        "state": "Iowa",
+        "zip": "16005"
+    },
+    "contact": {
+        "phone": "250.221.5022x375",
+        "servicePhone": "800515190"
+    },
+    "birthday": "2002-01-04",
+    "ip": "6.47.206.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Food side point agent. Interest food participant himself. Body whom company capital travel.\nTruth theory civil man mother participant building. Development society store thing instead event enjoy.",
+        "bio": "Material probably church list everyone wrong law. Lay positive generation. Different expert sure woman appear finally cell. Drive better culture whom."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
